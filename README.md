@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi there 👋, I am **Nourhan Omar** 😁
 
-<!--
-**Nourhan1738/Nourhan1738** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a STEM high school student from Egypt, passionate about programming and learning new technologies.  
+I am currently studying **Python** and **Java** part-time, building small projects to improve my coding skills.  
+I enjoy exploring software development and continuously practicing to enhance my technical abilities.
 
-Here are some ideas to get you started:
+- 💬 Ask me about programming, algorithms, and STEM school experiences  
+- 📫 How to reach me: **monome.6000@gmail.com**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Languages and Tools  
+![Python](https://img.shields.io/badge/-Python-black?logo=Python&style=social)&nbsp;&nbsp;
+![Java](https://img.shields.io/badge/-Java-black?logo=Java&style=social)
+
+---
+
+## 🚀 Project
+
+### **Smart Glasses for Quadriplegic Patients**  
+A prototype integrating **eye-tracking**, **voice commands**, and **head-movement sensors** using Python, OpenCV, and React.
+
+- **Backend:** Python + OpenCV + dlib + Flask + Socket.IO (for eye-tracking and blink detection)  
+- **Frontend:** React.js + Material UI + Socket.IO client (for live status display)  
+- **Eye Cursor Prototype:** React.js + WebGazer.js (for gaze-based cursor control)
